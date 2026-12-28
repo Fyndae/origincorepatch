@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.idsig
+releases/
+
+# Keystores & local secrets
+keystore.jks
+*.jks
+*.keystore
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
